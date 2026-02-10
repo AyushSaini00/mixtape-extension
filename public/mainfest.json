@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Mixtape Extension",
+  "version": "0.1.0",
+  "description": "Track YouTube Music listening sessions.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://music.youtube.com/*"],
+  "action": {
+    "default_title": "YT Music Usage",
+    "default_popup": "index.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://music.youtube.com/*"],
+      "js": ["contentScript.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
