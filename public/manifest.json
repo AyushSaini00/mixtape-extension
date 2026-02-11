@@ -7,7 +7,7 @@
   "host_permissions": ["https://music.youtube.com/*"],
   "action": {
     "default_title": "YT Music Usage",
-    "default_popup": "index.html"
+    "default_popup": "popup.html"
   },
   "content_scripts": [
     {
